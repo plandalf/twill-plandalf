@@ -1,0 +1,11 @@
+{
+ "name":"plandalf/twill-plandalf",
+ "type":"library",
+ "description":"Buy buttons, inline Checkouts and Deadline timers for Twill",
+ "license":"MIT",
+ "authors":[{"name":"Plandalf"}],
+ "require":{"php":"^8.0","area17/twill":"^3.6"},
+ "autoload":{"psr-4":{"Plandalf\\Twill\\":"src/"}},
+ "extra":{"laravel":{"providers":["Plandalf\\Twill\\PlandalfServiceProvider"]}},
+ "scripts":{"test":"@php test.php"}
+}
